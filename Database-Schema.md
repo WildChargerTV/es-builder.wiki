@@ -1,5 +1,6 @@
+# The Schema In Question
 ![image](https://github.com/user-attachments/assets/b97b1ea0-5450-4e31-a9df-be8b60c96721)
-### Some things to note
+## Some things to note
 1. The following fields are strings subject to stringified JSON data: 
     * `Loadouts.primaryWeapons` 
     * `Loadouts.secondaryWeapons`
