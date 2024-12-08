@@ -1,4 +1,4 @@
-# Why combine them?
+# Why combine User Stories & Frontend Routes?
 Because I feel like both pages say the exact same thing with different wording. Delivering this hybrid version saves time.
 
 ## `/`
