@@ -13,11 +13,14 @@ On the `/loadouts` page:
 
 ## `/loadouts/:loadoutId`
 On the `/loadouts/:loadoutId` page:
-* All users will see all of the necessary information on a loadout. 
-* Logged-in users will see a button allowing them to copy the loadout.
-* The owner of the loadout will see an edit button allowing them to edit the loadout.
+* All users will see all of the necessary information on a loadout. All edit controls are disabled.
+
+
+## `/loadouts/:loadoutId/edit`
+On the `/loadouts/:loadoutId/edit` page:
+* The owner of the existing loadout will be provided all controls to edit all details EXCEPT the current Ship. A "Submit" button at the bottom of the page will finalize the process, which will then redirect them to the `/loadouts` page.
 
 ## `/loadouts/new`
 On the `/loadouts/new` page:
 * Session authentication is required. All logged-out users are redirected to the landing page.
-* Logged-in users are given all the necessary tools to build their own loadout. A "Create" button at the bottom of the page will finalize the process, which will then redirect them to the `/loadouts/:loadoutId` page of their creation.
+* Logged-in users are given all the necessary tools to build their own loadout. A "Create" button at the bottom of the page will finalize the process, which will then redirect them to the `/loadouts` page.
