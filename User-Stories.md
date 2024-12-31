@@ -22,10 +22,6 @@ On the `/loadouts/new` page:
 * Session authentication is required. All logged-out users are redirected to the landing page.
 * Logged-in users are given all the necessary tools to build their own loadout. A "Create" button at the bottom of the page will finalize the process, which will then redirect them to the `/loadouts/:loadoutId` page of their creation.
 
-## `/loadouts/random`
-On the `/loadouts/random` page:
-* All users are redirected to a random `:loadoutId` that exists. The page itself has no content.
-
 ## `/profile`
 On the `/profile` page:
 * Session authentication is required. All logged-out users are redirected to the landing page.
