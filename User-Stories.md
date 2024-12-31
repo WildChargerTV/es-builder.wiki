@@ -21,15 +21,3 @@ On the `/loadouts/:loadoutId` page:
 On the `/loadouts/new` page:
 * Session authentication is required. All logged-out users are redirected to the landing page.
 * Logged-in users are given all the necessary tools to build their own loadout. A "Create" button at the bottom of the page will finalize the process, which will then redirect them to the `/loadouts/:loadoutId` page of their creation.
-
-## `/profile`
-On the `/profile` page:
-* Session authentication is required. All logged-out users are redirected to the landing page.
-* Logged-in users are redirected to their `/profile/:userId` page.
-
-## `/profile/:userId`
-On the `/profile/:userId` page:
-* All users are shown a list of that user's loadouts, sorted by newest first, in a summarized form. A toggle button will allow them to switch to oldest first.
-* The owner of the profile will see Edit and Delete buttons for every loadout on the list.
-* (Stretch Goal) The owner of the profile will be able to display their favorite part of each loadout category (e.g. Favorite Secondary: ARC-9000).
-* (Stretch Goal) Logged-in users can display up to 5 different Primary Weapons from their existing loadouts in a "trophy case" style module.
