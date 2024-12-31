@@ -10,6 +10,4 @@ In EVERSPACE, there are five different important Loadout Aspects: Ship Setup, Pr
 ## Secondary Feature: Custom Equippables
 No two EVERSPACE runs are the same - and this also applies to loadouts. Sometimes, the Pulse Laser MX you got on one run has slightly better stats than the one you got last run. When creating a loadout, it's important that these nuances are able to be recorded in your layout(s), but not necessarily required. For this reason, **Primary Weapons & Devices are considered "Custom Equippables"**.
 * **Create**: Given template data, users should be able to create custom equippables.
-* **Read**: (NOTE: STRETCH GOAL) Users should be able to see created custom equippables.
-* **Update**: Users should be able to edit custom equippables that they have created.
-* **Delete**: Users should be able to delete custom equippables that they have created.
+* **Read**: Users should be able to see created custom equippables.
